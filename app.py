@@ -346,7 +346,7 @@ if st.button(
                 )
             )
 
-            )
+            
 
             imagem_produto = imagem_para_part(
                 foto_produto
